@@ -1,4 +1,12 @@
 
+## 1.0.14 [12-24-2026]
+
+* Changes made at 2026.12.23_13:54PM
+
+See merge request itentialopensource/adapters/adapter-etsi_sol003!53
+
+---
+
 ## 1.0.13 [11-02-2026]
 
 * Changes made at 2026.10.30_10:11AM
